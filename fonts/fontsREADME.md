@@ -25,4 +25,4 @@ The *TexGyreHeros* family is a 'free' version of Helvetica, copies of otf are pr
 © 2027 https://www.simpubs.org/europa.html  
 email: mailto:europagrognard@simpubs.org  
 Creative Commons CC-BY-NC-SA International 4.0 see https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode  
-*Europa* is a trademark of the Europa Wargames System Foundation © 2027
+*Europa* is a trademark of the Europa Series Wargames Foundation © 2027

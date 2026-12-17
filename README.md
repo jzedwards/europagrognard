@@ -84,4 +84,4 @@ This counter rework is licensed under [CC BY-NC-SA 4.0](https://creativecommons.
 
 © 2027 [simpubs.org](https://www.simpubs.org/europa.html) | [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org)
 
-*Europa* is a trademark of the Europa Wargames System Foundation © 2027
+*Europa* is a trademark of the Europa Series Wargames Foundation © 2027
