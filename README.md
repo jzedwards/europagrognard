@@ -1,8 +1,19 @@
+---
+title: README
+description: README
+filename: README.md
+version: 1.0
+created: 2026-12-17
+updated: 2026-12-17
+author: J Edwards
+email: mailto:europagrognard@simpubs.org
+web: https://www.simpubs.org/europa.html
+---
 # Europagrognard wargame collection
 
-This repo contains files related to the classic wargame series, Europa. It is primarily a store for counter rework counter sheets and assets
+This repo contains files related to the classic wargame series, *Europa*. It is primarily a store for counter rework counter sheets and assets.
 
-## *Europa* in the East counter rework 
+## *Europa* counter rework 
 ### About these files
 This pdf contains reworks of the counters from the *Europa* series. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters are supplied where available also (and we will consider ‘integrated’ errata and scenario releases in future).
 How to use these files
