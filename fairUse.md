@@ -14,7 +14,7 @@ web: https://www.simpubs.org/europa.html
 
 These documents are made available under Fair Use.  
 
-*Copyright Disclaimer Under Section 107 of the Copyright Act 1976:*   
+*Copyright Disclaimer Under Section 107 of the Copyright Act 1976:*  
 Allowance is made for *Fair Use* for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. *Fair Use* is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favour of *Fair Use*.
 All rights and credit go directly to its rightful owners. No copyright infringement is intended.
 
@@ -32,7 +32,7 @@ All original content on simpubs.org is shared under CC BY-NC-SA International  4
 You are free to:
 
 - Share - copy and redistribute the material in any medium or format
-- Adapt - remix, transform, and build upon the material for any purpose, even commercially. Under the following terms:
+- Adapt - remix, transform, and build upon the material for any purpose. Under the following terms:
 - Attribution - You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 NonCommercial - You may not use the material for commercial purposes.
 - ShareAlike - If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.

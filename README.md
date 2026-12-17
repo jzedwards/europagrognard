@@ -19,7 +19,7 @@ This repo contains files related to the classic wargame series, *Europa*. It is 
 
 ### About these files
 
-This content contains reworks of the counters from the *Europa* series and supporting files. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet, except for errata and 1/2 sheets), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters are supplied where available also (and we will consider ‘integrated’ errata and scenario releases in future).
+This content contains reworks of the counters from the *Europa* series and supporting files. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet, except for errata and 1/2 sheets), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters are supplied where available also (and we will consider ‘integrated’ errata and scenario releases in future). You are free to edit these files, in fact you can easily do so in a pdf editor! However, if you re-distribute you must credit the original authors,
 
 ### How to use these files
 
@@ -39,7 +39,7 @@ The original master content is SVG, and the prints are PNG.
 
 - PNG (Portable Network Graphics): we use PNG outputs for an image rendition into this pdf file. PNG is a lossless, high quality format, and we render at 600 pixels per inch (ppi) for high quality 300x300 individual counters. You may see some jpeg copies for quick reference; JPG is a ‘lossy’ format which changes the image and is not recommended for high quality image sharing.
 
-This pdf is issued at 600ppi. If your version is blurred or poor quality, you likely have a copy that someone has edited.
+This pdf is issued in high quality vector, SVG format. If your version is blurred or poor quality, you likely have a copy that someone has edited or created from lower quality images.
 
 ### The Amazing Technicolour Dreamcoat
 
@@ -51,7 +51,7 @@ Symbols use the *Europa* font by Michael Purcell, which is made freely available
 
 ### AI declaration
 
-The designs, content and fonts are not created by Artificial Intelligence (AI). Counter data was human created (with errors) in a spreadsheet, based on manual ‘slices’ of counter scans. AI assisted in identifying variances and building spreadsheets for review of outputs, the printed counter sheets, and inserting and correcting data in the SVG counters. AI also proposed and undertook a corrections of the output against the originals. All of this original art design is human created, for good or ill.
+The designs, content and fonts are not created by Artificial Intelligence (AI). Counter data was human created (with errors) in a spreadsheet, based on manual ‘slices’ of counter scans. AI assisted in identifying variances and building spreadsheets for review of outputs, the printed counter sheets, and inserting and correcting data in the SVG counters. AI also proposed and undertook corrections of the output against the originals. All of this original art design is human created, for good or ill.
 
 ### Errata
 
