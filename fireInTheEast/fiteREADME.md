@@ -16,7 +16,7 @@ web: https://www.simpubs.org/europa.html
 
 This repo contains files related to the classic wargame series, *Europa*. It is primarily a store for counter rework counter sheets and assets.
 
-## *Europa* counter rework 
+## *Fire in the East* counter rework 
 ### About these files
 This pdf contains reworks of the counters from the GDW *Fire in the East*. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters are supplied where available also (and we will consider ‘integrated’ errata and scenario releases in future).
 How to use these files
