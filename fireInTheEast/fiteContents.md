@@ -16,7 +16,7 @@ web: https://www.simpubs.org/europa.html
 
 ```txt
 fiteContents.md (this file)
-europa-counters-fite-rework.pdf
+europa-counters-fite-rework-crop.pdf
 
 png
 europa-counters-001a-front-fite-rework.png
