@@ -10,7 +10,7 @@ email: mailto:europagrognard@simpubs.org
 web: https://www.simpubs.org/europa.html
 ---
 
-![logo](../europagrognard-logo-drop-grey.png)
+![logo](../assets/europagrognard-logo-drop-grey.png)
 
 # Europagrognard wargame collection
 
