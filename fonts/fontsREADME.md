@@ -1,6 +1,6 @@
 ---
-title: fontsREADME
-description: fontsREADME
+title: fonts README
+description: README
 filename: fontsREADME.md
 version: 1.0
 created: 2026-12-17
