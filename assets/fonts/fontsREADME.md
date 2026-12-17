@@ -18,9 +18,9 @@ Symbols use the *Europa* font by Michael T. Purcell, licensed under [CC BY 4.0](
 
 `europa-regular.v2.xlsx` provides glyph names and unicode for ease of reference. One day we will add some SVG versions here
 
-## TexGyreHeros
+## Tex Gyre Heros
 
-The *TexGyreHeros* family is a 'free' version of Helvetica, copies of otf are provided here for reference, but users should look to see if there are updates in the wild. It is released under the [GUST Font License](GUST-FONT-LICENSE.txt).
+The *Tex Gyre Heros* family is a 'free' version of Helvetica, copies of otf are provided here for reference, but users should look to see if there are updates in the wild. It is released under the [GUST Font License](GUST-FONT-LICENSE.txt).
 
 © 2027 https://www.simpubs.org/europa.html  
 email: mailto:europagrognard@simpubs.org  
