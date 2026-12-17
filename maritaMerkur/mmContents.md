@@ -27,7 +27,7 @@ license: CC-BY-NC-SA-4.0
 To save a file, open it and use GitHub's download button.
 
 - **PNG:** 600 ppi images, ready to print. Crop marks and grid lines are on the fronts only
-- **SVG text:** easy to edit, but needs the [fonts](../fonts/fontsREADME.md) installed to display properly
+- **SVG text:** easy to edit, but needs the [fonts](../assets/fonts/fontsREADME.md) installed to display properly
 - **SVG outline:** needs no fonts and works everywhere, but the text cannot be edited as text
 
 Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal).

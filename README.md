@@ -64,7 +64,7 @@ The counter colours (sp) do NOT match original printed *Europa* colours. We have
 
 ### Fonts
 
-Symbols use the *Europa* font by Michael Purcell, which is made freely available. Text uses the [TeX Gyre Heros](https://www.gust.org.pl/projects/e-foundry/tex-gyre/heros) family, which is a (free) open source variant of the (commercial, paid) Helvetica used in the original *Europa* counters. Note there is some design variance in symbols and marker graphics. This is, typically, intentional. Both fonts are in the [fonts folder](fonts/fontsREADME.md).
+Symbols use the *Europa* font by Michael Purcell, which is made freely available. Text uses the [TeX Gyre Heros](https://www.gust.org.pl/projects/e-foundry/tex-gyre/heros) family, which is a (free) open source variant of the (commercial, paid) Helvetica used in the original *Europa* counters. Note there is some design variance in symbols and marker graphics. This is, typically, intentional. Both fonts are in the [fonts folder](assets/fonts/fontsREADME.md).
 
 ### AI declaration
 
