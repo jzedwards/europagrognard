@@ -11,7 +11,7 @@ license: CC-BY-NC-SA-4.0
 
 # Europagrognard wargame collection
 
-This repo contains files related to the classic wargame series, *Europa*. It is primarily a store for counter rework counter sheets and assets.
+This repo contains original content files related to the classic wargame series, *Europa*. It is primarily a store for counter rework counter sheets and assets.
 
 ![Sample counters from five Europa games](assets/europa-counters-preview.png)
 
