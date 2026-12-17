@@ -2,7 +2,7 @@
 title: fonts README
 description: README
 filename: fontsREADME.md
-version: 1.1
+version: 1.2
 created: 2026-12-17
 updated: 2026-12-17
 author: J Edwards
@@ -24,5 +24,5 @@ The *TexGyreHeros* family is a 'free' version of Helvetica, copies of otf are pr
 
 © 2027 https://www.simpubs.org/europa.html  
 email: mailto:europagrognard@simpubs.org  
-Creative Commons CC-BY-NC-SA International 4.0 see https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode  
+This page and the counter rework are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode). The fonts have their own licences, as above.  
 *Europa* is a trademark of the Europa Series Wargames Foundation © 2027
