@@ -67,6 +67,9 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 ```txt
 fiteREADME.md
 fairUse.md
+europa-counters-fite-rework.pdf
+
+png
 europa-counters-001a-front-fite-rework.png
 europa-counters-001a-rear-fite-rework.png
 europa-counters-002a-front-fite-rework.png
@@ -87,8 +90,24 @@ europa-counters-040-front-only-fite-rework.png
 europa-counters-041-front-only-fite-rework.png
 europa-counters-042-front-fite-rework.png
 europa-counters-042-rear-fite-rework.png
+
+png\crop
+PNG files with crop marks eg europa-counters-001a-front-fite-rework-crop.png
+
+png\grid
+PNG files with grid marks eg europa-counters-001a-front-fite-rework-grid.png
+
+svg\outline
+SVG files rendered in outline, no requirement for font files, works everywhere
+eg europa-counters-001a-front-fite-rework-outline.svg
+
+svg\text
+SVG files rendered in text (for easy edit), font files required. Will display inconsistently on a device without the font files installed
+eg europa-counters-001a-front-fite-rework-outline.svg
+
+svg\text\counters 
+svg\outline\counters 
+Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal)
 ```
 
-Front files also have -crop and -grid versions for pnp.
 
-SVG files will be added; along with individual counter SVGs at 300x300 and 75x75 (for Vassal)
