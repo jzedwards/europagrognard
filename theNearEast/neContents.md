@@ -1,55 +1,33 @@
----
+<!--
 title: The Near East Contents
-description: Contents
 filename: neContents.md
-version: 1.0
+version: 2.0
 created: 2026-12-17
 updated: 2026-12-17
 author: J Edwards
-email: mailto:europagrognard@simpubs.org
-web: https://www.simpubs.org/europa.html
----
+license: CC-BY-NC-SA-4.0
+-->
 
-![logo](../assets/europagrognard-logo-drop-grey.png)
+![Europagrognard logo](../assets/europagrognard-logo-drop-grey.png)
 
 ## *The Near East* Contents
 
-One sheet, 035, of 240 counters.
+1 sheet, 240 counters. [Back to the main page](../README.md)
 
-```txt
-neContents.md (this file)
-europa-counters-ne-rework-crop.pdf (front and rear, crop marks on the front)
+**Print and play:** [europa-counters-ne-rework-crop.pdf](europa-counters-ne-rework-crop.pdf) (141 KB) has every sheet, front then rear, with crop marks on the fronts. Print at 100%, not 'fit to page'.
 
-png
-europa-counters-035-front-ne-rework.png
-europa-counters-035-rear-ne-rework.png
+### Sheets
 
-png/crop
-PNG file with crop marks (front only)
-europa-counters-035-front-ne-rework-crop.png
+| Sheet | Clean PNG | Crop marks PNG | Grid lines PNG | SVG text | SVG outline |
+|---|---|---|---|---|---|
+| 035 | [front](png/europa-counters-035-front-ne-rework.png) / [rear](png/europa-counters-035-rear-ne-rework.png) | [front](png/crop/europa-counters-035-front-ne-rework-crop.png) | [front](png/grid/europa-counters-035-front-ne-rework-grid.png) | [front](svg/text/europa-counters-035-front-ne-rework-text.svg) / [rear](svg/text/europa-counters-035-rear-ne-rework-text.svg) | [front](svg/outline/europa-counters-035-front-ne-rework-outline.svg) / [rear](svg/outline/europa-counters-035-rear-ne-rework-outline.svg) |
 
-png/grid
-PNG file with grid marks (front only)
-europa-counters-035-front-ne-rework-grid.png
+To save a file, open it and use GitHub's download button.
 
-svg/outline
-SVG files rendered in outline, no requirement for font files, works everywhere
-europa-counters-035-front-ne-rework-outline.svg
-europa-counters-035-rear-ne-rework-outline.svg
+- **PNG:** 600 ppi images, ready to print. Crop marks and grid lines are on the fronts only
+- **SVG text:** easy to edit, but needs the [fonts](../fonts/fontsREADME.md) installed to display properly
+- **SVG outline:** needs no fonts and works everywhere, but the text cannot be edited as text
 
-svg/text
-SVG files rendered in text (for easy edit), font files required. Will display inconsistently on a device without the font files installed
-europa-counters-035-front-ne-rework-text.svg
-europa-counters-035-rear-ne-rework-text.svg
+Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal).
 
-svg/text/counters
-svg/outline/counters
-Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal)
-
-../README.md
-../fairUse.md
-../fonts
-  europa-regular.v2.otf
-  europa-regular.v2.xlsx (guide to Europa font)
-  Tex Gyre Heros and Tex Gyre Heros Cn otf files (8 files)
-```
+See also: [fair use](../fairUse.md), [licence](../LICENSE)

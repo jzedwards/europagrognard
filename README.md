@@ -1,25 +1,38 @@
----
+<!--
 title: README
-description: README
 filename: README.md
-version: 1.1
+version: 2.0
 created: 2026-12-17
 updated: 2026-12-17
 author: J Edwards
-email: mailto:europagrognard@simpubs.org
-web: https://www.simpubs.org/europa.html
----
-![logo](assets/europagrognard-logo-drop-grey.png)
+license: CC-BY-NC-SA-4.0
+-->
+![Europagrognard logo](assets/europagrognard-logo-drop-grey.png)
 
-## Europagrognard wargame collection
+# Europagrognard wargame collection
 
 This repo contains files related to the classic wargame series, *Europa*. It is primarily a store for counter rework counter sheets and assets.
+
+![Sample counters from five Europa games](assets/europa-counters-preview.png)
+
+## Downloads
+
+| Game | Sheets | Counters | Print and play | Sheets and SVGs |
+|---|---|---|---|---|
+| *Fire in the East* | 12 | 2,880 | [PDF](fireInTheEast/europa-counters-fite-rework-crop.pdf) (1.1 MB) | [All files](fireInTheEast/fiteContents.md) |
+| *Marita-Merkur* | 3 | 600 | [PDF](maritaMerkur/europa-counters-mm-rework-crop.pdf) (312 KB) | [All files](maritaMerkur/mmContents.md) |
+| *Case White* | 2 | 480 | [PDF](caseWhite/europa-counters-cw-rework-crop.pdf) (235 KB) | [All files](caseWhite/cwContents.md) |
+| *Fall of France* | 9 | 2,040 | [PDF](fallOfFrance/europa-counters-fof-rework-crop.pdf) (962 KB) | [All files](fallOfFrance/fofContents.md) |
+| *The Near East* | 1 | 240 | [PDF](theNearEast/europa-counters-ne-rework-crop.pdf) (141 KB) | [All files](theNearEast/neContents.md) |
+| **Total** | **27** | **6,240** | | |
+
+**Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 
 ## *Europa* counter rework
 
 ### About these files
 
-This content contains reworks of the counters from the *Europa* series and supporting files. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet, except for errata and 1/2 sheets), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters are supplied where available also (and we will consider ‘integrated’ errata and scenario releases in future).
+This content contains reworks of the counters from the *Europa* series and supporting files. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet, except for errata and 1/2 sheets), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters will be added where available (and we will consider ‘integrated’ errata and scenario releases in future).
 
 ### How to use these files
 
@@ -29,7 +42,7 @@ If you want to print and play (PnP), the front sheet files are provided in three
 - Crop marks: small + marks at the corners of the counters. These are pretty much invisible once the counters are cut out and trimmed, especially if you use a corner clipper. The + can be hard to see, however, so we also provide…
 - Grid lines: a grid of cut lines for easier cutting
 
-There is also one PDF per game with all its sheets, front then rear. The crop marks are on the fronts, as a layer you can switch off in viewers that support PDF layers.
+The PDF for each game has the crop marks as a layer, which you can switch off in viewers that support PDF layers.
 
 We recommend printing each sheet on label paper (at 100%, do not 'fit to page'); sticking the front sheet (with crop marks) to card and pushing a thumbtack through corners of the print bleed to align rear. Then put a couple of small holes in the rear sheet (no crop marks) to guide and stick it down. Then cut with a roller cutter and a steel rule. This will take a lot of effort for FitE, enjoy.
 
@@ -39,7 +52,7 @@ The original master content is SVG, and the prints are PNG and PDF.
 
 - SVG (Scalable Vector Graphics): a format which enables sharp accuracy as you zoom in and out, by mathematically describing the images/text. We publish 2 SVG versions of the sheets. One with editable text, if you want to make changes, and one which is outlined as paths, the mathematical representation of text and symbols
 
-- PNG (Portable Network Graphics): an image of each sheet, ready to print. PNG is a lossless, high quality format, and we render at 600 pixels per inch (ppi) for high quality 300x300 individual counters. You may see some jpeg copies for quick reference; JPG is a ‘lossy’ format which changes the image and is not recommended for high quality image sharing.
+- PNG (Portable Network Graphics): an image of each sheet, ready to print. PNG is a lossless, high quality format, and we render at 600 pixels per inch (ppi) for high quality 300x300 individual counters.
 
 - PDF (Portable Document Format): made from the SVG text, with the fonts embedded, so it is sharp at any zoom and needs no fonts installed
 
@@ -51,7 +64,7 @@ The counter colours (sp) do NOT match original printed *Europa* colours. We have
 
 ### Fonts
 
-Symbols use the *Europa* font by Michael Purcell, which is made freely available for non-commercial use. Text uses the *TexGyreHeros* family, which is a (free) open source variant of the (commercial, paid) Helvetica used in the original *Europa* counters. Note there is some design variance in symbols and marker graphics. This is, typically, intentional.
+Symbols use the *Europa* font by Michael Purcell, which is made freely available. Text uses the [TeX Gyre Heros](https://www.gust.org.pl/projects/e-foundry/tex-gyre/heros) family, which is a (free) open source variant of the (commercial, paid) Helvetica used in the original *Europa* counters. Note there is some design variance in symbols and marker graphics. This is, typically, intentional. Both fonts are in the [fonts folder](fonts/fontsREADME.md).
 
 ### AI declaration
 
@@ -59,16 +72,16 @@ The designs, content and fonts are not created by Artificial Intelligence (AI). 
 
 ### Errata
 
-There are approximately 13,000 Europa land counters (not counting scenario variants), so this content may contain errors. These counters are provided without warranty, for personal research and enhancement. We welcome your feedback and corrections.
+There are approximately 13,000 Europa land counters (not counting scenario variants), so this content may contain errors. These counters are provided without warranty, for personal research and enhancement. We welcome your feedback and corrections: please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the game, sheet number and counter.
 
 ### Pre-printed and die-cut counters
 
 We are considering releasing 240 counter SPI style (2x6x20 blocks) prints via a partner. We may even consider 5/8” versions. Contact us for more information.  
 
-© 2027 https://www.simpubs.org/europa.html  
-email: mailto:europagrognard@simpubs.org  
+### Licence and contact
 
-Creative Commons CC-BY-NC-SA International 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode  
-The licence covers this counter rework. It does not cover the original *Europa* assets, or the fonts, which have their own terms.
+This counter rework is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): you can share and adapt it if you credit us, keep it non-commercial and use the same licence. It does not cover the original *Europa* assets, or the fonts, which have their own terms. See the [licence](LICENSE) and [fair use statement](fairUse.md).
+
+© 2027 [simpubs.org](https://www.simpubs.org/europa.html) | [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org)
 
 *Europa* is a trademark of the Europa Wargames System Foundation © 2027

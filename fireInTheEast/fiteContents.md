@@ -1,67 +1,44 @@
----
+<!--
 title: Fire in the East Contents
-description: Contents
 filename: fiteContents.md
-version: 1.0
+version: 2.0
 created: 2026-12-17
 updated: 2026-12-17
 author: J Edwards
-email: mailto:europagrognard@simpubs.org
-web: https://www.simpubs.org/europa.html
----
+license: CC-BY-NC-SA-4.0
+-->
 
-![logo](../assets/europagrognard-logo-drop-grey.png)
+![Europagrognard logo](../assets/europagrognard-logo-drop-grey.png)
 
 ## *Fire in the East* Contents
 
-```txt
-fiteContents.md (this file)
-europa-counters-fite-rework-crop.pdf
+12 sheets, 2,880 counters. [Back to the main page](../README.md)
 
-png
-europa-counters-001a-front-fite-rework.png
-europa-counters-001a-rear-fite-rework.png
-europa-counters-002a-front-fite-rework.png
-europa-counters-002a-rear-fite-rework.png
-europa-counters-003a-front-fite-rework.png
-europa-counters-003a-rear-fite-rework.png
-europa-counters-004a-front-fite-rework.png
-europa-counters-004a-rear-fite-rework.png
-europa-counters-005a-front-fite-rework.png
-europa-counters-005a-rear-fite-rework.png
-europa-counters-036-front-fite-rework.png
-europa-counters-036-rear-fite-rework.png
-europa-counters-037-front-fite-rework.png
-europa-counters-037-rear-fite-rework.png
-europa-counters-038-front-only-fite-rework.png
-europa-counters-039-front-only-fite-rework.png
-europa-counters-040-front-only-fite-rework.png
-europa-counters-041-front-only-fite-rework.png
-europa-counters-042-front-fite-rework.png
-europa-counters-042-rear-fite-rework.png
+**Print and play:** [europa-counters-fite-rework-crop.pdf](europa-counters-fite-rework-crop.pdf) (1.1 MB) has every sheet, front then rear, with crop marks on the fronts. Print at 100%, not 'fit to page'.
 
-png/crop
-PNG files with crop marks eg europa-counters-001a-front-fite-rework-crop.png
+### Sheets
 
-png/grid
-PNG files with grid marks eg europa-counters-001a-front-fite-rework-grid.png
+| Sheet | Clean PNG | Crop marks PNG | Grid lines PNG | SVG text | SVG outline |
+|---|---|---|---|---|---|
+| 001a | [front](png/europa-counters-001a-front-fite-rework.png) / [rear](png/europa-counters-001a-rear-fite-rework.png) | [front](png/crop/europa-counters-001a-front-fite-rework-crop.png) | [front](png/grid/europa-counters-001a-front-fite-rework-grid.png) | [front](svg/text/europa-counters-001a-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-001a-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-001a-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-001a-rear-fite-rework-outline.svg) |
+| 002a | [front](png/europa-counters-002a-front-fite-rework.png) / [rear](png/europa-counters-002a-rear-fite-rework.png) | [front](png/crop/europa-counters-002a-front-fite-rework-crop.png) | [front](png/grid/europa-counters-002a-front-fite-rework-grid.png) | [front](svg/text/europa-counters-002a-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-002a-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-002a-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-002a-rear-fite-rework-outline.svg) |
+| 003a | [front](png/europa-counters-003a-front-fite-rework.png) / [rear](png/europa-counters-003a-rear-fite-rework.png) | [front](png/crop/europa-counters-003a-front-fite-rework-crop.png) | [front](png/grid/europa-counters-003a-front-fite-rework-grid.png) | [front](svg/text/europa-counters-003a-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-003a-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-003a-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-003a-rear-fite-rework-outline.svg) |
+| 004a | [front](png/europa-counters-004a-front-fite-rework.png) / [rear](png/europa-counters-004a-rear-fite-rework.png) | [front](png/crop/europa-counters-004a-front-fite-rework-crop.png) | [front](png/grid/europa-counters-004a-front-fite-rework-grid.png) | [front](svg/text/europa-counters-004a-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-004a-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-004a-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-004a-rear-fite-rework-outline.svg) |
+| 005a | [front](png/europa-counters-005a-front-fite-rework.png) / [rear](png/europa-counters-005a-rear-fite-rework.png) | [front](png/crop/europa-counters-005a-front-fite-rework-crop.png) | [front](png/grid/europa-counters-005a-front-fite-rework-grid.png) | [front](svg/text/europa-counters-005a-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-005a-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-005a-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-005a-rear-fite-rework-outline.svg) |
+| 036 | [front](png/europa-counters-036-front-fite-rework.png) / [rear](png/europa-counters-036-rear-fite-rework.png) | [front](png/crop/europa-counters-036-front-fite-rework-crop.png) | [front](png/grid/europa-counters-036-front-fite-rework-grid.png) | [front](svg/text/europa-counters-036-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-036-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-036-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-036-rear-fite-rework-outline.svg) |
+| 037 | [front](png/europa-counters-037-front-fite-rework.png) / [rear](png/europa-counters-037-rear-fite-rework.png) | [front](png/crop/europa-counters-037-front-fite-rework-crop.png) | [front](png/grid/europa-counters-037-front-fite-rework-grid.png) | [front](svg/text/europa-counters-037-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-037-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-037-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-037-rear-fite-rework-outline.svg) |
+| 038 (front only) | [front](png/europa-counters-038-front-only-fite-rework.png) | [front](png/crop/europa-counters-038-front-only-fite-rework-crop.png) | [front](png/grid/europa-counters-038-front-only-fite-rework-grid.png) | [front](svg/text/europa-counters-038-front-only-fite-rework-text.svg) | [front](svg/outline/europa-counters-038-front-only-fite-rework-outline.svg) |
+| 039 (front only) | [front](png/europa-counters-039-front-only-fite-rework.png) | [front](png/crop/europa-counters-039-front-only-fite-rework-crop.png) | [front](png/grid/europa-counters-039-front-only-fite-rework-grid.png) | [front](svg/text/europa-counters-039-front-only-fite-rework-text.svg) | [front](svg/outline/europa-counters-039-front-only-fite-rework-outline.svg) |
+| 040 (front only) | [front](png/europa-counters-040-front-only-fite-rework.png) | [front](png/crop/europa-counters-040-front-only-fite-rework-crop.png) | [front](png/grid/europa-counters-040-front-only-fite-rework-grid.png) | [front](svg/text/europa-counters-040-front-only-fite-rework-text.svg) | [front](svg/outline/europa-counters-040-front-only-fite-rework-outline.svg) |
+| 041 (front only) | [front](png/europa-counters-041-front-only-fite-rework.png) | [front](png/crop/europa-counters-041-front-only-fite-rework-crop.png) | [front](png/grid/europa-counters-041-front-only-fite-rework-grid.png) | [front](svg/text/europa-counters-041-front-only-fite-rework-text.svg) | [front](svg/outline/europa-counters-041-front-only-fite-rework-outline.svg) |
+| 042 | [front](png/europa-counters-042-front-fite-rework.png) / [rear](png/europa-counters-042-rear-fite-rework.png) | [front](png/crop/europa-counters-042-front-fite-rework-crop.png) | [front](png/grid/europa-counters-042-front-fite-rework-grid.png) | [front](svg/text/europa-counters-042-front-fite-rework-text.svg) / [rear](svg/text/europa-counters-042-rear-fite-rework-text.svg) | [front](svg/outline/europa-counters-042-front-fite-rework-outline.svg) / [rear](svg/outline/europa-counters-042-rear-fite-rework-outline.svg) |
 
-svg/outline
-SVG files rendered in outline, no requirement for font files, works everywhere
-eg europa-counters-001a-front-fite-rework-outline.svg
+To save a file, open it and use GitHub's download button.
 
-svg/text
-SVG files rendered in text (for easy edit), font files required. Will display inconsistently on a device without the font files installed
-eg europa-counters-001a-front-fite-rework-text.svg
+- **PNG:** 600 ppi images, ready to print. Crop marks and grid lines are on the fronts only
+- **SVG text:** easy to edit, but needs the [fonts](../fonts/fontsREADME.md) installed to display properly
+- **SVG outline:** needs no fonts and works everywhere, but the text cannot be edited as text
 
-svg/text/counters 
-svg/outline/counters 
-Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal)
+Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal).
 
-../README.md
-../fairUse.md
-../fonts
-  europa-regular.v2.otf
-  europa-regular.v2.xlsx (guide to Europa font)
-  Tex Gyre Heros and Tex Gyre Heros Cn otf files (8 files)
-```
+See also: [fair use](../fairUse.md), [licence](../LICENSE)

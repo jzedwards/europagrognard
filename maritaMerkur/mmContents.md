@@ -1,55 +1,35 @@
----
+<!--
 title: Marita-Merkur Contents
-description: Contents
 filename: mmContents.md
-version: 1.0
+version: 2.0
 created: 2026-12-17
 updated: 2026-12-17
 author: J Edwards
-email: mailto:europagrognard@simpubs.org
-web: https://www.simpubs.org/europa.html
----
+license: CC-BY-NC-SA-4.0
+-->
 
-![logo](../assets/europagrognard-logo-drop-grey.png)
+![Europagrognard logo](../assets/europagrognard-logo-drop-grey.png)
 
 ## *Marita-Merkur* Contents
 
-Three sheets, 020 to 022, of 240 counters each, except 022, a half sheet of 120 counters.
+3 sheets, 600 counters. [Back to the main page](../README.md)
 
-```txt
-mmContents.md (this file)
-europa-counters-mm-rework-crop.pdf (all sheets, front then rear, crop marks on the fronts)
+**Print and play:** [europa-counters-mm-rework-crop.pdf](europa-counters-mm-rework-crop.pdf) (312 KB) has every sheet, front then rear, with crop marks on the fronts. Print at 100%, not 'fit to page'.
 
-png
-europa-counters-020-front-mm-rework.png
-europa-counters-020-rear-mm-rework.png
-europa-counters-021-front-mm-rework.png
-europa-counters-021-rear-mm-rework.png
-europa-counters-022-front-mm-rework.png
-europa-counters-022-rear-mm-rework.png
+### Sheets
 
-png/crop
-PNG files with crop marks (fronts only) eg europa-counters-020-front-mm-rework-crop.png
+| Sheet | Clean PNG | Crop marks PNG | Grid lines PNG | SVG text | SVG outline |
+|---|---|---|---|---|---|
+| 020 | [front](png/europa-counters-020-front-mm-rework.png) / [rear](png/europa-counters-020-rear-mm-rework.png) | [front](png/crop/europa-counters-020-front-mm-rework-crop.png) | [front](png/grid/europa-counters-020-front-mm-rework-grid.png) | [front](svg/text/europa-counters-020-front-mm-rework-text.svg) / [rear](svg/text/europa-counters-020-rear-mm-rework-text.svg) | [front](svg/outline/europa-counters-020-front-mm-rework-outline.svg) / [rear](svg/outline/europa-counters-020-rear-mm-rework-outline.svg) |
+| 021 | [front](png/europa-counters-021-front-mm-rework.png) / [rear](png/europa-counters-021-rear-mm-rework.png) | [front](png/crop/europa-counters-021-front-mm-rework-crop.png) | [front](png/grid/europa-counters-021-front-mm-rework-grid.png) | [front](svg/text/europa-counters-021-front-mm-rework-text.svg) / [rear](svg/text/europa-counters-021-rear-mm-rework-text.svg) | [front](svg/outline/europa-counters-021-front-mm-rework-outline.svg) / [rear](svg/outline/europa-counters-021-rear-mm-rework-outline.svg) |
+| 022 (half sheet) | [front](png/europa-counters-022-front-mm-rework.png) / [rear](png/europa-counters-022-rear-mm-rework.png) | [front](png/crop/europa-counters-022-front-mm-rework-crop.png) | [front](png/grid/europa-counters-022-front-mm-rework-grid.png) | [front](svg/text/europa-counters-022-front-mm-rework-text.svg) / [rear](svg/text/europa-counters-022-rear-mm-rework-text.svg) | [front](svg/outline/europa-counters-022-front-mm-rework-outline.svg) / [rear](svg/outline/europa-counters-022-rear-mm-rework-outline.svg) |
 
-png/grid
-PNG files with grid marks (fronts only) eg europa-counters-020-front-mm-rework-grid.png
+To save a file, open it and use GitHub's download button.
 
-svg/outline
-SVG files rendered in outline, no requirement for font files, works everywhere
-eg europa-counters-020-front-mm-rework-outline.svg
+- **PNG:** 600 ppi images, ready to print. Crop marks and grid lines are on the fronts only
+- **SVG text:** easy to edit, but needs the [fonts](../fonts/fontsREADME.md) installed to display properly
+- **SVG outline:** needs no fonts and works everywhere, but the text cannot be edited as text
 
-svg/text
-SVG files rendered in text (for easy edit), font files required. Will display inconsistently on a device without the font files installed
-eg europa-counters-020-front-mm-rework-text.svg
+Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal).
 
-svg/text/counters
-svg/outline/counters
-Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal)
-
-../README.md
-../fairUse.md
-../fonts
-  europa-regular.v2.otf
-  europa-regular.v2.xlsx (guide to Europa font)
-  Tex Gyre Heros and Tex Gyre Heros Cn otf files (8 files)
-```
+See also: [fair use](../fairUse.md), [licence](../LICENSE)
