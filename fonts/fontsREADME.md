@@ -2,7 +2,7 @@
 title: fonts README
 description: README
 filename: fontsREADME.md
-version: 1.0
+version: 1.1
 created: 2026-12-17
 updated: 2026-12-17
 author: J Edwards
@@ -12,7 +12,7 @@ web: https://www.simpubs.org/europa.html
 
 # Fonts
 
-Symbols use the *Europa* font by Michael Purcell, which is made freely available for non-commercial use. Text uses the *TexGyreHeros* family, which is a (free) open source version of the (commercial, paid) Helvetica used in the original *Europa* counters. Note there is some design variance in symbols and marker graphics. This is, typically, intentional.
+Symbols use the *Europa* font by Michael T. Purcell, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as stated in the font file. Text uses the *TexGyreHeros* family, which is a (free) open source version of the (commercial, paid) Helvetica used in the original *Europa* counters. Note there is some design variance in symbols and marker graphics. This is, typically, intentional.
 
 ## europa-regular.v2.otf
 
@@ -20,7 +20,7 @@ Symbols use the *Europa* font by Michael Purcell, which is made freely available
 
 ## TexGyreHeros
 
-The *TexGyreHeros* family is a 'free' version of Helvetica, copies of otf are provided here for reference, but users should look to see if there are updates in the wild.
+The *TexGyreHeros* family is a 'free' version of Helvetica, copies of otf are provided here for reference, but users should look to see if there are updates in the wild. It is released under the [GUST Font License](GUST-FONT-LICENSE.txt).
 
 © 2027 https://www.simpubs.org/europa.html  
 email: mailto:europagrognard@simpubs.org  
