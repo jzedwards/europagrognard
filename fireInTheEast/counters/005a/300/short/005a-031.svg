@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="300" data-marker="crossDiscSwastikaOnRed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>crossDiscSwastikaOnRed: black cross lines, white disc and black swastika on red</title>
+ <desc>black cross lines 16 wide (thickened: owner 2026-12-15, in the 005a 03 MASTER, 029-056 fix 'thicken black lines on german side'; the scan measures about 17-22 of 300 with its blur) through the centre, edge to edge; a white disc, radius 68, black edge 5; a black swastika on a 5 x 5 grid of 15 (75 a side), turned 45 degrees, centred; on red, as printed (Fire in the East 05a 029-056; owner 2026-12-14, from chat: 'draw D01a, rear red; gate 005a'). Plain coordinates, no transform.</desc>
+ <rect x="0" y="0" width="300" height="300" style="fill:red;stroke:none"/>
+ <path d="M142 0H158V300H142Z M0 142H300V158H0Z" style="fill:#000000;stroke:none"/>
+ <circle cx="150" cy="150" r="65.5" style="fill:white;stroke:#000000;stroke-width:5"/>
+ <path d="M128.79 118.18L181.82 171.21L171.21 181.82L118.18 128.79Z M171.21 118.18L181.82 128.79L128.79 181.82L118.18 171.21Z M181.82 128.79L203.03 150L192.43 160.61L171.21 139.39Z M160.61 171.21L171.21 181.82L150 203.03L139.39 192.43Z M107.57 139.39L128.79 160.61L118.18 171.21L96.97 150Z M150 96.97L160.61 107.57L139.39 128.79L128.79 118.18Z" style="fill:#000000;stroke:none"/>
+</svg>

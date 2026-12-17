@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="75" height="75" data-marker="minorAirfieldGoldenrod" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>minorAirfieldGoldenrod: airstrip, black on goldenrod</title>
+ <desc>The minor airfield (airstrip) of M00007, its two bars in black on the Soviet (SUSU) background goldenrod; the owner's geometry with its transforms resolved to plain coordinates (owner 2026-12-09, Case White 19). No transform.</desc>
+ <rect x="0" y="0" width="300" height="300" style="fill:goldenrod;stroke:none"/>
+ <rect x="65.85" y="135.23" width="168.75" height="18.75" style="fill:#000000;stroke:none"/>
+ <polygon points="77.88,218.27 221.63,70.37 235.07,83.44 91.32,231.34" style="fill:#000000;stroke:none"/>
+</svg>

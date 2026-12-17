@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="75" height="75" data-marker="factory1Goldenrod" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>factory1Goldenrod: Factory 1 (Europa font U+0426), black on goldenrod</title>
+ <desc>Europa font character U+0426 (Factory 1, notes 385), outlined, about 125 wide and 105 high as printed, centred; black on goldenrod (SUSU, Soviet) (Fire in the East 40; owner 2026-12-15, from chat: 'we need a new sov factory marker. there is a factory icon in font. we also need a fort with 2 inside'). Plain coordinates, no transform.</desc>
+ <rect x="0" y="0" width="300" height="300" style="fill:goldenrod;stroke:none"/>
+ <path d="M201.63 101.73C163.66 103.21 98.72 89.4 95.11 105.01H104.64C125.85 128.85 187.5 118 202.46 110.93C207.06 107.81 211.83 101.73 201.63 101.73ZM113.85 105.18C109.24 95.48 163.66 102.88 184.7 104.85C197.85 106.17 196.04 109.62 188.65 110.28C156.43 114.06 116.48 108.63 113.85 105.18ZM198.51 202.5V155.48H195.06L152.81 169.79L152.97 155.32H150.01L106.61 169.79L104.64 107.15H95.11L92.31 202.5ZM122.23 176.53V181.79H112.86V176.53ZM137.19 176.53V181.79H128.31V176.53ZM152.64 176.53V181.79H143.27V176.53ZM168.1 176.53V181.79H158.73V176.53ZM183.55 176.53V181.79H174.34V176.53ZM122.23 185.73V194.94H112.86V185.73ZM137.68 185.73V194.94H128.31V185.73ZM152.64 185.73V194.94H143.27V185.73ZM168.1 185.73V194.94H158.73V185.73ZM183.55 185.73V194.94H174.34V185.73Z" style="fill:#000000;stroke:none"/>
+</svg>

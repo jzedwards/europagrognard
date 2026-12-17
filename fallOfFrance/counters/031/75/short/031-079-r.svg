@@ -1,0 +1,9 @@
+<svg width="75" height="75" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" version="1.1">
+ <title>L13184 rear: 4 hv AA aa5 (LW)</title>
+ <desc>Rebuilt from the land template, positions from 'Europa Master Unit data file v21' (simpubs.org), CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Does not cover the original Europa documents and assets.</desc>
+ <rect x="0" y="0" width="45" height="45" style="fill:lightblue" />
+ <svg data-marker="majorAirfield" viewBox="0 0 300 300" x="0" y="0" width="45" height="45" version="1.1">
+  <path d="M212.1307 106.0483 248.4886 69.4602 236.7528 57.7244 211.6705 81.8864 211.4403 48.75H192.571L193.0312 96.3835L95.4631 198.3239H48.75V216.733H80.5057L59.1051 236.983L74.0625 249.6392L107.429 216.733H193.7216V251.25H212.1307V216.733H251.25V198.3239H212.1307Z" style="fill:#000000" />
+ </svg>
+ <path d="m 11.8969,11.6996 c 0,-1.3594 -0.8438,-2.2313 -2.0719,-2.2313 -0.4406,0 -0.7688,0.1125 -1.1531,0.4031 l 0.2156,-1.3875 H 11.6344 V 7.3121 H 8.0813 L 7.4906,11.0152 h 1.1812 c 0.1406,-0.3281 0.4406,-0.5062 0.8438,-0.5062 0.6656,0 1.0687,0.4125 1.0687,1.2188 0,0.7781 -0.4125,1.1906 -1.0687,1.1906 -0.5719,0 -0.9187,-0.2906 -0.9187,-0.825 h -1.2937 c 0,1.1625 0.9,1.95 2.1938,1.95 1.425,0 2.4,-0.9094 2.4,-2.3438 z" />
+</svg>

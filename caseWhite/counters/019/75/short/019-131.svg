@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="75" height="75"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">letterWDarkSeaGreen: &quot;W&quot; in black on darkseagreen</title>
+  <desc
+     id="desc1">German Heer (GEGE) colour darkseagreen, black text in TeX Gyre Heros Regular 168 px, upper case W, cap height 122.5 (18.4 of 45, as printed on Case White 19-131), centred (owner 2026-12-09: not bold). Plain coordinates, no transform.</desc>
+  <rect
+     x="0"
+     y="0"
+     width="300"
+     height="300"
+     style="fill:darkseagreen;stroke:none"
+     id="rect1" />
+  <path
+     d="m 226.77598,88.727997 h -17.472 l -22.512,99.456003 -27.888,-99.456003 h -16.8 L 114.88798,188.184 91.871979,88.727997 h -17.472 L 105.81598,211.2 h 17.136 l 27.384,-100.632 28.224,100.632 h 17.136 z"
+     id="text1"
+     style="font-size:168px;font-family:'TeX Gyre Heros';text-anchor:middle"
+     aria-label="W" />
+</svg>

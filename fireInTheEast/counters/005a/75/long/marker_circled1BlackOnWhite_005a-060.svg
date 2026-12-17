@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="75" height="75"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">circled1BlackOnWhite: &quot;1&quot; in a ring, black on white</title>
+  <desc
+     id="desc1">&quot;1&quot; in TeX Gyre Heros Bold 9 pt (75 px) inside a black ring, outer radius 75 (stroke 12), centred (Fire in the East 05a; owner 2026-12-14, from chat: '005 has a buch of new markers; most are simple text; review and create'). Plain coordinates, no transform.</desc>
+  <rect
+     x="0"
+     y="0"
+     width="300"
+     height="300"
+     style="fill:white;stroke:none"
+     id="rect1" />
+  <circle
+     cx="150"
+     cy="150"
+     r="69"
+     style="fill:none;stroke:#000000;stroke-width:12"
+     id="circle1" />
+  <path
+     d="m 157.50001,177 v -53.175 h -6.975 c -1.65,6.3 -7.125,9.525 -16.275,9.525 v 6.975 h 12.75 V 177 Z"
+     id="text1"
+     style="font-weight:bold;font-size:75px;font-family:'TeX Gyre Heros';text-anchor:middle"
+     aria-label="1" />
+</svg>

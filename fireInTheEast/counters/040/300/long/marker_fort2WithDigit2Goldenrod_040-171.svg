@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="300" height="300"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">fort2WithDigit2Goldenrod: the fort2 hexagon with a 2 inside, black on goldenrod</title>
+  <desc
+     id="desc1">the hexagon of M00003 fort2 as drawn (stroke 11.43), a 2 in TeX Gyre Heros Bold 12 pt (100 px) centred inside; black on goldenrod (SUSU, Soviet) (Fire in the East 40; owner 2026-12-15, from chat: 'we need a new sov factory marker. there is a factory icon in font. we also need a fort with 2 inside'). Plain coordinates, no transform.</desc>
+  <rect
+     x="0"
+     y="0"
+     width="300"
+     height="300"
+     style="fill:goldenrod;stroke:none"
+     id="rect1" />
+  <path
+     d="M237.28 150.1 193.81 225.41 106.85 225.41 63.38 150.1 106.85 74.8 193.81 74.8Z"
+     style="fill:none;stroke:#000000;stroke-width:11.43"
+     id="path1" />
+  <path
+     d="m 173.70001,136.1 c 0,-13.7 -9.4,-22.5 -24.3,-22.5 -14.7,0 -23.3,8.7 -23.3,23.7 0,0.6 0,1.4 0.1,2.5 h 13.4 v -2.3 c 0,-7.9 3.7,-12.5 10.1,-12.5 6.2,0 10,4.3 10,11.4 0,7.8 -2.5,10.9 -18.1,22 -12,8.2 -15.7,14.5 -16.4,27.6 h 48.2 v -12.5 h -30 c 1.8,-3.8 4,-5.8 14.4,-13.4 12.3,-9 15.9,-14.4 15.9,-24 z"
+     id="text1"
+     style="font-weight:bold;font-size:100px;font-family:'TeX Gyre Heros';text-anchor:middle"
+     aria-label="2" />
+</svg>

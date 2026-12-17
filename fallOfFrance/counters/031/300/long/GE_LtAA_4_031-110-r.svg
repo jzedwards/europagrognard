@@ -1,0 +1,9 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" version="1.1">
+ <title>L13187 rear: 4 Lt AA aa2 (LW)</title>
+ <desc>Rebuilt from the land template, positions from 'Europa Master Unit data file v21' (simpubs.org), CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Does not cover the original Europa documents and assets.</desc>
+ <rect x="0" y="0" width="45" height="45" style="fill:lightblue" />
+ <svg data-marker="airfield2" viewBox="0 0 300 300" x="0" y="0" width="45" height="45" version="1.1">
+  <path d="M48.75 198.3239H95.4631L193.0312 96.3835L192.571 48.75H211.4403L211.6705 81.8864L236.7528 57.7244L248.4886 69.4602L212.1307 106.0483V198.3239H251.25V216.733H212.1307V251.25H193.7216V216.733H107.429L74.0625 249.6392L59.1051 236.983L80.5057 216.733H48.75ZM193.7216 198.3239V121.9261L121.9261 198.3239Z" style="fill:#000000" />
+ </svg>
+ <path d="m 11.8781,9.2809 c 0,-1.2844 -0.8812,-2.1094 -2.2781,-2.1094 -1.3781,0 -2.1844,0.8156 -2.1844,2.2219 0,0.0563 0,0.1313 0.0094,0.2344 h 1.2563 v -0.2156 c 0,-0.7406 0.3469,-1.1719 0.9469,-1.1719 0.5812,0 0.9375,0.4031 0.9375,1.0688 0,0.7313 -0.2344,1.0219 -1.6969,2.0625 -1.125,0.7688 -1.4719,1.3594 -1.5375,2.5875 H 11.85 V 12.7871 H 9.0375 c 0.1688,-0.3563 0.375,-0.5437 1.35,-1.2563 1.1531,-0.8438 1.4906,-1.35 1.4906,-2.25 z" />
+</svg>

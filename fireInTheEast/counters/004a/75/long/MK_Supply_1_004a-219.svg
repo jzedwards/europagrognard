@@ -1,0 +1,7 @@
+<svg width="75" height="75" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" version="1.1">
+ <title>L20819 front: 1 Supply</title>
+ <desc>Rebuilt from the land template, positions from 'Europa Master Unit data file v21' (simpubs.org), CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Does not cover the original Europa documents and assets.</desc>
+ <rect x="0" y="0" width="45" height="45" style="fill:white" />
+ <path d="m 22.469,6.0265 c -5.58,0 -10.125,4.545 -10.125,10.125 0,5.58 4.545,10.125 10.125,10.125 5.6475,0 10.125,-4.4775 10.125,-10.125 0,-5.8275 -4.2975,-10.125 -10.125,-10.125 z M 13.5815,16.1515 c 0,-5.1525 3.735,-8.8875 8.8875,-8.8875 V 25.039 c -5.1525,0 -8.8875,-3.735 -8.8875,-8.8875 z" />
+ <path d="m 23.5305,39.274 v -9.3056 h -1.2206 c -0.2888,1.1025 -1.2469,1.6669 -2.8481,1.6669 v 1.2206 h 2.2313 v 6.4181 z" />
+</svg>

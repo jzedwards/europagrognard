@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg width="300" height="300"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1"><pattern
+       id="EMFhbasepattern"
+       patternUnits="userSpaceOnUse"
+       width="6"
+       height="6"
+       x="0"
+       y="0" /></defs><g
+     id="layer1"><rect
+       style="fill:#1e90ff;stroke:#000000;stroke-width:0"
+       id="bg"
+       width="300"
+       height="300"
+       x="0"
+       y="0" /></g><g
+     id="layer4"
+     style="display:inline"><path
+       style="font-weight:bold;font-size:66.6667px;line-height:71.4284px;font-family:'TeX Gyre Heros';-inkscape-font-specification:'TeX Gyre Heros Bold';text-align:center;word-spacing:0px;text-anchor:middle;stroke:#000000;stroke-width:0"
+       d="M 126.83334,126.66877 111.23333,101.86876 126.23334,78.068744 H 114.63333 L 105.69999,94.068752 97.166657,78.068744 H 85.299984 l 14.800006,24.133346 -15.33334,24.46668 h 11.600006 l 9.266674,-16.86668 9.33334,16.86668 z m 44.46668,0 -15.60001,-24.80001 15.00001,-23.800016 h -11.60001 l -8.93334,16.000008 -8.53333,-16.000008 h -11.86668 l 14.80001,24.133346 -15.33334,24.46668 h 11.6 l 9.26668,-16.86668 9.33333,16.86668 z m 44.46668,0 -15.60001,-24.80001 15.00001,-23.800016 h -11.60001 l -8.93334,16.000008 -8.53334,-16.000008 h -11.86667 l 14.80001,24.133346 -15.33334,24.46668 h 11.6 l 9.26668,-16.86668 9.33333,16.86668 z"
+       id="army"
+       aria-label="XXX" /><path
+       style="font-weight:bold;font-size:75px;line-height:80.3569px;font-family:'TeX Gyre Heros';-inkscape-font-specification:'TeX Gyre Heros Bold';text-align:center;word-spacing:0px;text-anchor:middle;stroke:#000000;stroke-width:0"
+       d="m 142.23752,170.325 h -11.325 l -11.925,41.175 -12.15,-41.175 H 95.512521 L 113.96252,225 h 9.525 z M 159.71251,225 v -54.675 h -11.25 V 225 Z m 20.84999,0 v -54.675 h -11.25 V 225 Z m 20.84999,0 v -54.675 h -11.25 V 225 Z"
+       id="corps"
+       aria-label="VIII" /></g></svg>
