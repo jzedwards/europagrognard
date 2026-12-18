@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="300" height="300"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">letterTWhiteOnBlack: &quot;T&quot; in white on black</title>
+  <desc
+     id="desc1">SS (GESS) colours, white text on black, TeX Gyre Heros Regular 168 px, upper case T, cap height 122.5 as the W in M00116 (Case White 19-144; owner 2026-12-09: not bold). Plain coordinates, no transform.</desc>
+  <rect
+     x="0"
+     y="0"
+     width="300"
+     height="300"
+     style="fill:#000000;stroke:none"
+     id="rect1" />
+  <path
+     d="M 198.29999,102.504 V 88.727997 h -96.096 V 102.504 h 40.32 V 211.2 h 15.624 V 102.504 Z"
+     id="text1"
+     style="font-size:168px;font-family:'TeX Gyre Heros';text-anchor:middle;fill:#ffffff"
+     aria-label="T" />
+</svg>

@@ -1,0 +1,16 @@
+<svg width="300" height="300" data-marker="blankSym" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" version="1.1" id="svg1">
+  <title id="title1">L00001 front</title>
+  <desc id="desc1">Derived from 'Europa Master Unit data file v21' (simpubs.org), licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Split into single counters.</desc>
+  <defs id="defs1">
+    <rect x="-330" y="126" width="36" height="12" id="rect105420-7" />
+    <rect x="-132" y="150" width="38.171089" height="37.837463" id="rect28163" />
+    <rect x="-336" y="150" width="47.943729" height="19.025312" id="rect65136-2" />
+    <rect x="-336" y="150" width="47.943729" height="19.025312" id="rect65136-2-47" />
+  </defs>
+  <g transform="translate(0,0)" id="g12289">
+    <g id="g12287" transform="translate(112.5, -90)">
+      <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:9.375" id="rect12249" height="45" x="-112.5" y="90" width="45" />
+      <path style="font-weight:bold;font-size:24px;line-height:1.25;font-family:Europa;-inkscape-font-specification:'Europa Bold';text-align:center;text-anchor:middle;white-space:pre" d="m -122.51406,168.84 h 19.2 v -14.4 h -19.2 z m 18.24,-13.44 v 12.48 h -17.28 V 155.4 Z" id="text12273" transform="matrix(0.93750002,0,0,0.93750002,15.825922,-41.623375)" aria-label="A" />
+    </g>
+  </g>
+  </svg>

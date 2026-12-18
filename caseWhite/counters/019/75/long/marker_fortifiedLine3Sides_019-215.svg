@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="75" height="75" data-marker="fortifiedLine3Sides" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>fortifiedLine3Sides: the fort hexagon cut in two, its top three sides</title>
+ <desc>The owner's fort2 hexagon (same size, stroke 11.431), top half, centred on the counter as printed (FoF 26-233; owner 2026-12-08: the same as the fort hex cut in 2). Plain coordinates, no transform. The earlier drawing is fortifiedLine3Sides.old.svg.</desc>
+ <path d="M 237.285,187.652 L 193.808,112.348 L 106.855,112.348 L 63.378,187.652" style="fill:none;stroke:#000000;stroke-width:11.431;stroke-linejoin:miter;stroke-linecap:butt"/>
+</svg>

@@ -24,7 +24,7 @@
 <svg id="c001" x="123" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02979 rear: 7-8 Mot XX 1</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c001-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c001-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c001-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c001-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c001-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">1</text>
@@ -32,7 +32,7 @@
 <svg id="c002" x="115" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02983 rear: 7-8 Mot XX 3</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c002-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c002-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c002-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c002-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c002-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">3</text>
@@ -40,7 +40,7 @@
 <svg id="c003" x="107" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02986 rear: 7-8 Mot XX 5</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c003-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c003-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c003-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c003-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c003-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">5</text>
@@ -48,7 +48,7 @@
 <svg id="c004" x="99" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02987 rear: 7-8 Mot XX 9</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c004-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c004-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c004-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c004-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c004-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">9</text>
@@ -56,7 +56,7 @@
 <svg id="c005" x="91" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02980 rear: 8-8 Mot XX 12</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c005-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c005-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c005-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c005-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c005-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">12</text>
@@ -64,7 +64,7 @@
 <svg id="c006" x="83" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02981 rear: 7-8 Mot XX 15</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c006-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c006-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c006-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c006-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c006-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">15</text>
@@ -72,7 +72,7 @@
 <svg id="c007" x="75" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L02982 rear: 7-8 Mot XX 25</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c007-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c007-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c007-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ď</text>
 <text id="c007-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-6</text>
 <text id="c007-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">25</text>
@@ -96,7 +96,7 @@
 <svg id="c012" x="91" y="19" width="8" height="8" viewBox="0 0 45 45">
 <title>L02877 rear: 6-6 Inf XX 10</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c012-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c012-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c012-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c012-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c012-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">10</text>
@@ -104,7 +104,7 @@
 <svg id="c013" x="83" y="19" width="8" height="8" viewBox="0 0 45 45">
 <title>L02878 rear: 6-6 Inf XX 11</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c013-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c013-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c013-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c013-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c013-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">11</text>
@@ -112,7 +112,7 @@
 <svg id="c014" x="75" y="19" width="8" height="8" viewBox="0 0 45 45">
 <title>L02879 rear: 6-6 Inf XX 13</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c014-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c014-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c014-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c014-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c014-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">13</text>
@@ -120,7 +120,7 @@
 <svg id="c015" x="123" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02881 rear: 6-6 Inf XX 14</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c015-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c015-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c015-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c015-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c015-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">14</text>
@@ -136,7 +136,7 @@
 <svg id="c018" x="99" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02884 rear: 6-6 Inf XX 19</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c018-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c018-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c018-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c018-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c018-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">19</text>
@@ -148,7 +148,7 @@
 <svg id="c020" x="83" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02887 rear: 6-6 Inf XX 21</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c020-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c020-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c020-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c020-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c020-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">21</text>
@@ -160,7 +160,7 @@
 <svg id="c022" x="123" y="38" width="8" height="8" viewBox="0 0 45 45">
 <title>L02889 rear: 6-6 Inf XX 23</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c022-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c022-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c022-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c022-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c022-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">23</text>
@@ -176,7 +176,7 @@
 <svg id="c025" x="99" y="38" width="8" height="8" viewBox="0 0 45 45">
 <title>L03013 rear: 6-8 Mtn XX 27</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c025-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c025-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c025-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">i</text>
 <text id="c025-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c025-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">27</text>
@@ -184,7 +184,7 @@
 <svg id="c026" x="91" y="38" width="8" height="8" viewBox="0 0 45 45">
 <title>L03014 rear: 6-8 Mtn XX 28</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c026-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c026-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c026-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">i</text>
 <text id="c026-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c026-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">28</text>
@@ -192,7 +192,7 @@
 <svg id="c027" x="83" y="38" width="8" height="8" viewBox="0 0 45 45">
 <title>L03015 rear: 6-8 Mtn XX 29</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c027-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c027-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c027-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">i</text>
 <text id="c027-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c027-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">29</text>
@@ -200,7 +200,7 @@
 <svg id="c028" x="75" y="38" width="8" height="8" viewBox="0 0 45 45">
 <title>L03016 rear: 6-8 Mtn XX 30</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c028-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c028-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c028-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">i</text>
 <text id="c028-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c028-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">30</text>
@@ -208,7 +208,7 @@
 <svg id="c029" x="123" y="49" width="8" height="8" viewBox="0 0 45 45">
 <title>L03017 rear: 5-8 Mtn XX 31</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c029-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c029-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c029-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">i</text>
 <text id="c029-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c029-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">31</text>
@@ -224,7 +224,7 @@
 <svg id="c032" x="99" y="49" width="8" height="8" viewBox="0 0 45 45">
 <title>L02897 rear: 6-6 Inf XX 36</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c032-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c032-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c032-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c032-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c032-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">36</text>
@@ -236,7 +236,7 @@
 <svg id="c034" x="83" y="49" width="8" height="8" viewBox="0 0 45 45">
 <title>L02900 rear: 6-6 Inf XX 42</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c034-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c034-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c034-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c034-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c034-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">42</text>
@@ -244,7 +244,7 @@
 <svg id="c035" x="75" y="49" width="8" height="8" viewBox="0 0 45 45">
 <title>L02901 rear: 6-6 Inf XX 43</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c035-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c035-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c035-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c035-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-6</text>
 <text id="c035-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">43</text>
@@ -336,7 +336,7 @@
 <svg id="c057" x="123" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02791 rear: 6-8 Cav XX 1 DC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c057-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c057-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c057-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c057-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c057-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">1 DC</text>
@@ -344,7 +344,7 @@
 <svg id="c058" x="115" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02793 rear: 6-8 Cav XX 2 DC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c058-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c058-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c058-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c058-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c058-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2 DC</text>
@@ -352,7 +352,7 @@
 <svg id="c059" x="107" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02795 rear: 6-8 Cav XX 3 DC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c059-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c059-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c059-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c059-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c059-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">3 DC</text>
@@ -360,7 +360,7 @@
 <svg id="c060" x="99" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02792 rear: 5-8 Cav XX 1 DLC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c060-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c060-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c060-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c060-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c060-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">1 DLC</text>
@@ -368,7 +368,7 @@
 <svg id="c061" x="91" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02794 rear: 5-8 Cav XX 2 DLC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c061-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c061-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c061-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c061-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c061-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2 DLC</text>
@@ -376,7 +376,7 @@
 <svg id="c062" x="83" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02796 rear: 5-8 Cav XX 3 DLC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c062-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c062-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c062-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c062-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c062-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">3 DLC</text>
@@ -384,7 +384,7 @@
 <svg id="c063" x="75" y="92" width="8" height="8" viewBox="0 0 45 45">
 <title>L02797 rear: 5-8 Cav XX 4 DLC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c063-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c063-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c063-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c063-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c063-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">4 DLC</text>
@@ -392,7 +392,7 @@
 <svg id="c064" x="123" y="100" width="8" height="8" viewBox="0 0 45 45">
 <title>L02798 rear: 5-8 Cav XX 5 DLC</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c064-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c064-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c064-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">c</text>
 <text id="c064-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
 <text id="c064-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">5 DLC</text>
@@ -400,7 +400,7 @@
 <svg id="c065" x="115" y="100" width="8" height="8" viewBox="0 0 45 45">
 <title>L02956 rear: 7-9-10 Mech XX 1 DLM</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c065-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c065-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c065-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">f</text>
 <text id="c065-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-8</text>
 <text id="c065-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">1 DLM</text>
@@ -408,7 +408,7 @@
 <svg id="c066" x="107" y="100" width="8" height="8" viewBox="0 0 45 45">
 <title>L02958 rear: 7-9-10 Mech XX 2 DLM</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c066-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c066-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c066-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">f</text>
 <text id="c066-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-8</text>
 <text id="c066-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2 DLM</text>
@@ -416,7 +416,7 @@
 <svg id="c067" x="99" y="100" width="8" height="8" viewBox="0 0 45 45">
 <title>L02959 rear: 7-9-10 Mech XX 3 DLM</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c067-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c067-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c067-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">f</text>
 <text id="c067-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-8</text>
 <text id="c067-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">3 DLM</text>
@@ -664,7 +664,7 @@
 <svg id="c128" x="5" y="19" width="8" height="8" viewBox="0 0 45 45">
 <title>L02844 rear: 2-5-4 Fort XX Mtmdy</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c128-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c128-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c128-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c128-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">1-4</text>
 <text id="c128-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Mtmdy</text>
@@ -672,7 +672,7 @@
 <svg id="c129" x="61" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02840 rear: 4-7-4 Fort XX Crus</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c129-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c129-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c129-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c129-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-4</text>
 <text id="c129-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Crus</text>
@@ -680,7 +680,7 @@
 <svg id="c130" x="53" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02848 rear: 3-4-4 Fort XX Thion</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c130-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c130-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c130-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c130-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">1-4</text>
 <text id="c130-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Thion</text>
@@ -688,7 +688,7 @@
 <svg id="c131" x="45" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02837 rear: 2-5-4 Fort XX Boulay</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c131-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c131-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c131-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c131-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">1-4</text>
 <text id="c131-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Boulay</text>
@@ -696,7 +696,7 @@
 <svg id="c132" x="37" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02841 rear: 3-6-4 Fort XX Faulq</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c132-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c132-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c132-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c132-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">1-4</text>
 <text id="c132-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Faulq</text>
@@ -704,7 +704,7 @@
 <svg id="c133" x="29" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02847 rear: 2-5-4 Fort XX Sarre</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c133-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c133-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c133-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c133-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">1-4</text>
 <text id="c133-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Sarre</text>
@@ -712,7 +712,7 @@
 <svg id="c134" x="21" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02849 rear: 4-5-4 Fort XX Vosg</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c134-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c134-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c134-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c134-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-4</text>
 <text id="c134-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Vosg</text>
@@ -720,7 +720,7 @@
 <svg id="c135" x="13" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02846 rear: 4-5-4 Fort XX Rohrb</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c135-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c135-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c135-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c135-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-4</text>
 <text id="c135-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Rohrb</text>
@@ -728,7 +728,7 @@
 <svg id="c136" x="5" y="30" width="8" height="8" viewBox="0 0 45 45">
 <title>L02842 rear: 4-6-4 Fort XX Hagen</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c136-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c136-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c136-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c136-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-4</text>
 <text id="c136-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">Hagen</text>
@@ -736,7 +736,7 @@
 <svg id="c137" x="61" y="38" width="8" height="8" viewBox="0 0 45 45">
 <title>L02838 rear: 2-5-4 Fort XX B-Rhn</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
-<text id="c137-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">Cadre</text>
+<text id="c137-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:6.4px;text-anchor:middle">Cadre</text>
 <text id="c137-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">ο</text>
 <text id="c137-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">1-4</text>
 <text id="c137-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">B-Rhn</text>
@@ -1128,7 +1128,7 @@
 <text id="c231-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">3</text>
 </svg>
 <svg id="c232" x="5" y="149" width="8" height="8" viewBox="0 0 45 45">
-<title>L13202 rear: 4-2-8* Arm X 2 DCR/2</title>
+<title>L02695 rear: 4-2-8* Arm X 2 DCR/2</title>
 <rect x="0" y="0" width="45" height="45" fill="dodgerblue"/>
 <text id="c232-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
 <text id="c232-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">a</text>
