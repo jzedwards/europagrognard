@@ -24,7 +24,8 @@ This repo contains original content files related to the classic wargame series,
 | *Case White* | 2 | 480 | [PDF](caseWhite/europa-counters-cw-rework-crop.pdf) (235 KB) | [All files](caseWhite/cwContents.md) |
 | *Fall of France* | 9 | 2,040 | [PDF](fallOfFrance/europa-counters-fof-rework-crop.pdf) (962 KB) | [All files](fallOfFrance/fofContents.md) |
 | *The Near East* | 1 | 240 | [PDF](theNearEast/europa-counters-ne-rework-crop.pdf) (141 KB) | [All files](theNearEast/neContents.md) |
-| **Total** | **27** | **6,240** | | |
+| *Spain and Portugal* | 1 | 240 | [PDF](spainAndPortugal/europa-counters-sp-rework-crop.pdf) (112 KB) | [All files](spainAndPortugal/spContents.md) |
+| **Total** | **28** | **6,480** | | |
 
 **Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 
