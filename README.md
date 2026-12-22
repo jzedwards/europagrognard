@@ -1,9 +1,9 @@
 <!--
 title: README
 filename: README.md
-version: 2.0
+version: 2.1
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 author: J Edwards
 license: CC-BY-NC-SA-4.0
 -->
@@ -25,7 +25,10 @@ This repo contains original content files related to the classic wargame series,
 | *Fall of France* | 9 | 2,040 | [PDF](fallOfFrance/europa-counters-fof-rework-crop.pdf) (962 KB) | [All files](fallOfFrance/fofContents.md) |
 | *The Near East* | 1 | 240 | [PDF](theNearEast/europa-counters-ne-rework-crop.pdf) (141 KB) | [All files](theNearEast/neContents.md) |
 | *Spain and Portugal* | 1 | 240 | [PDF](spainAndPortugal/europa-counters-sp-rework-crop.pdf) (112 KB) | [All files](spainAndPortugal/spContents.md) |
-| **Total** | **28** | **6,480** | | |
+| *Their Finest Hour* (1976), release candidate | 8 | 1,386 | [PDF](theirFinestHour/europa-counters-tfh-rework-crop.pdf) (633 KB) | [All files](theirFinestHour/tfhContents.md) |
+| **Total** | **36** | **7,866** | | |
+
+**New: *Their Finest Hour*, release candidate 1 (22 December 2026).** The sheets are complete, but a last check against the original scans is still running, so some counters may change before the final release. Corrections are welcome.
 
 **Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 
@@ -33,7 +36,7 @@ This repo contains original content files related to the classic wargame series,
 
 ### About these files
 
-This content contains reworks of the counters from the *Europa* series and supporting files. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet, except for errata and 1/2 sheets), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters will be added where available (and we will consider ‘integrated’ errata and scenario releases in future).
+This content contains reworks of the counters from the *Europa* series and supporting files. They are laid out in the same counter format as the original print (15 columns, 16 rows, 240 counters per sheet, except for errata and 1/2 sheets; *Their Finest Hour* has 19 columns and 10 rows, 190 counters, in landscape), but are original SVG designs rendered to images in a US Letter (8 ½ x 11”) format. The output is, broadly, intended to be a facsimile of the originals for reference. Errata counters will be added where available (and we will consider ‘integrated’ errata and scenario releases in future).
 
 ### How to use these files
 

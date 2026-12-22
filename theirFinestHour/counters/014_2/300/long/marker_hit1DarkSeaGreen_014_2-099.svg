@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="300" data-marker="hit1DarkSeaGreen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>hit1DarkSeaGreen: hit1 on darkseagreen (GEGE)</title>
+ <desc>Europagrognard counter rework, license CC BY-NC-SA 4.0, does not cover original Europa assets</desc>
+ <rect x="0" y="0" width="300" height="300" style="fill:darkseagreen;stroke:none"/>
+ <path d="M 171.158 139.426 H 207.129 V 159.527 H 171.158 L 196.631 184.999 L 182.389 199.241 L 156.917 173.687 V 209.739 H 136.897 V 173.687 L 111.425 199.241 L 97.184 184.999 L 122.656 159.527 H 86.686 V 139.426 H 122.656 L 97.184 114.035 L 111.425 99.794 L 136.816 125.185 L 136.897 89.296 H 156.917 V 125.266 L 182.389 99.794 L 196.631 114.035 Z" style="fill:#000000;stroke:none"/>
+</svg>

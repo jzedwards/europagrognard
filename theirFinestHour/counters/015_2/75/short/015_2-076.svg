@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="75" height="75"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">factoryWithDigit4Tan: factory with &quot;4&quot; below, black on tan (GBGB)</title>
+  <desc>Europagrognard counter rework, license CC BY-NC-SA 4.0, does not cover original Europa assets</desc>
+  <rect
+     x="0"
+     y="0"
+     width="300"
+     height="300"
+     style="fill:tan;stroke:none"
+     id="rect1" />
+  <path
+     d="M201.63 93.73 C163.66 95.21 98.72 81.40 95.11 97.01 H104.64 C125.85 120.85 187.50 110.00 202.46 102.93 C207.06 99.81 211.83 93.73 201.63 93.73 ZM113.85 97.18 C109.24 87.48 163.66 94.88 184.70 96.85 C197.85 98.17 196.04 101.62 188.65 102.28 C156.43 106.06 116.48 100.63 113.85 97.18 ZM198.51 194.50 V147.48 H195.06 L152.81 161.79 L152.97 147.32 H150.01 L106.61 161.79 L104.64 99.15 H95.11 L92.31 194.50 Z"
+     style="fill:#000000;stroke:none"
+     id="path1" />
+  <path
+     d="m 171.03201,261.754 v -9.048 h -5.772 v -34.008 h -12.87 l -20.202,33.852 v 9.204 h 22.152 V 274 h 10.92 v -12.246 z m -16.692,-9.048 h -14.43 l 14.43,-23.634 z"
+     id="text1"
+     style="font-weight:bold;font-size:78px;font-family:'TeX Gyre Heros';text-anchor:middle"
+     aria-label="4" />
+</svg>

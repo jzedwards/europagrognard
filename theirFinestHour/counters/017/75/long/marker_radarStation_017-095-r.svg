@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="75" height="75"
+  
+  
+   viewBox="0 0 300 300"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">digits6BlackOnWhite: &quot;6&quot;, black on white</title>
+  <desc>Europagrognard counter rework, license CC BY-NC-SA 4.0, does not cover original Europa assets</desc>
+  <rect
+     x="0"
+     y="0"
+     width="300"
+     height="300"
+     style="fill:white;stroke:none"
+     id="rect1" />
+  <path
+     d="m 180.84802,142.768 c 0,-17.408 -10.752,-28.544 -26.368,-28.544 -7.424,0 -12.416,2.176 -18.048,8.064 0.768,-18.304 3.968,-26.496 15.104,-26.496 5.76,0 8.832,2.304 11.136,8.064 h 16.64 c -2.304,-14.976 -12.416,-22.528 -27.264,-22.528 -21.888,0 -33.536,16.896 -33.536,49.536 0,15.616 1.92,24.448 6.528,31.744 5.248,8.448 14.72,12.544 25.472,12.544 18.048,0 30.336,-12.672 30.336,-32.384 z m -17.024,1.152 c 0,9.728 -5.888,15.872 -13.824,15.872 -8.192,0 -13.824,-5.888 -13.824,-15.488 0,-9.984 5.632,-16 13.952,-16 8.32,0 13.696,5.632 13.696,15.616 z"
+     id="text1"
+     style="font-weight:bold;font-size:128px;font-family:'TeX Gyre Heros';text-anchor:middle"
+     aria-label="6" />
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="75" height="75" data-marker="supplyDepotSteelBlue" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>supplyDepotSteelBlue: supply depot on steelblue (GEKR), black half on the left</title>
+ <desc>Europagrognard counter rework, license CC BY-NC-SA 4.0, does not cover original Europa assets</desc>
+ <rect x="0" y="0" width="300" height="300" style="fill:steelblue;stroke:none"/>
+ <path d="M150 48.75 C205.8 48.75 251.25 94.2 251.25 150 C251.25 205.8 205.8 251.25 150 251.25 C93.525 251.25 48.75 206.475 48.75 150 C48.75 91.725 91.725 48.75 150 48.75 ZM238.875 150 C238.875 98.475 201.525 61.125 150 61.125 V238.875 C201.525 238.875 238.875 201.525 238.875 150 Z" style="fill:#000000;fill-rule:nonzero"/>
+</svg>
