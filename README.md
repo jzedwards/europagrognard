@@ -1,9 +1,9 @@
 <!--
 title: README
 filename: README.md
-version: 2.1
+version: 2.2
 created: 2026-12-17
-updated: 2026-12-22
+updated: 2026-12-23
 author: J Edwards
 license: CC-BY-NC-SA-4.0
 -->
@@ -25,10 +25,10 @@ This repo contains original content files related to the classic wargame series,
 | *Fall of France* | 9 | 2,040 | [PDF](fallOfFrance/europa-counters-fof-rework-crop.pdf) (962 KB) | [All files](fallOfFrance/fofContents.md) |
 | *The Near East* | 1 | 240 | [PDF](theNearEast/europa-counters-ne-rework-crop.pdf) (141 KB) | [All files](theNearEast/neContents.md) |
 | *Spain and Portugal* | 1 | 240 | [PDF](spainAndPortugal/europa-counters-sp-rework-crop.pdf) (112 KB) | [All files](spainAndPortugal/spContents.md) |
-| *Their Finest Hour* (1976), release candidate | 8 | 1,386 | [PDF](theirFinestHour/europa-counters-tfh-rework-crop.pdf) (633 KB) | [All files](theirFinestHour/tfhContents.md) |
+| *Their Finest Hour* (1976) | 8 | 1,386 | [PDF](theirFinestHour/europa-counters-tfh-rework-crop.pdf) (633 KB) | [All files](theirFinestHour/tfhContents.md) |
 | **Total** | **36** | **7,866** | | |
 
-**New: *Their Finest Hour*, release candidate 1 (22 December 2026).** The sheets are complete, but a last check against the original scans is still running, so some counters may change before the final release. Corrections are welcome.
+**New: *Their Finest Hour*, final release (23 December 2026).** The last check against the original scans is finished. One counter changed since release candidate 1: sheet 15-2, number 134, now has the unit id 2C (it was 20). Corrections are welcome.
 
 **Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 

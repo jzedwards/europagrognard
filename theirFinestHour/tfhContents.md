@@ -1,9 +1,9 @@
 <!--
 title: Their Finest Hour Contents
 filename: tfhContents.md
-version: 1.0
+version: 1.1
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 author: J Edwards
 license: CC-BY-NC-SA-4.0
 -->
@@ -14,7 +14,7 @@ license: CC-BY-NC-SA-4.0
 
 8 sheets, 1,386 counters. [Back to the main page](../README.md)
 
-**Release candidate 1 (22 December 2026).** Every sheet is complete and reviewed, but a last check of each counter against the original scans is still running, so some counters may change before the final release. If you find an error, please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the sheet number and counter.
+**Final release (23 December 2026).** Every sheet is complete, and the last check against the original scans is finished. One counter changed since release candidate 1: sheet 15-2, number 134, now has the unit id 2C (it was 20). If you find an error, please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the sheet number and counter.
 
 **Print and play:** [europa-counters-tfh-rework-crop.pdf](europa-counters-tfh-rework-crop.pdf) (633 KB) has every sheet, front then rear, with crop marks on the fronts. Print at 100%, not 'fit to page'.
 
