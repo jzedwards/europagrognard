@@ -1,7 +1,7 @@
 <!--
 title: Western Desert Contents
 filename: wdContents.md
-version: 1.0
+version: 1.1
 created: 2026-12-23
 updated: 2026-12-23
 author: J Edwards
@@ -14,7 +14,7 @@ license: CC-BY-NC-SA-4.0
 
 2 sheets, 480 counters. [Back to the main page](../README.md)
 
-**Release candidate 1 (23 December 2026).** Both sheets are complete, but a last check of each counter against the original scans is still running, so some counters may change before the final release. If you find an error, please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the sheet number and counter.
+**Release candidate 1 (23 December 2026).** Both sheets are complete, but a last check of each counter against the original scans is still running, so some counters may change before the final release. Changed on sheet 033 since the first upload: the airfields (99-112, 225-227, 233-235) now face the way they were printed, and the rears of 79 and 80 are 5-3-10. If you find an error, please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the sheet number and counter.
 
 **Print and play:** the PDF will come with the final release. Until then, print the crop marks PNG for the front and the clean PNG for the rear, on US Letter at 100%, not 'fit to page'.
 
