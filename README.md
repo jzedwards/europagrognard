@@ -1,7 +1,7 @@
 <!--
 title: README
 filename: README.md
-version: 2.2
+version: 2.3
 created: 2026-12-17
 updated: 2026-12-23
 author: J Edwards
@@ -26,7 +26,10 @@ This repo contains original content files related to the classic wargame series,
 | *The Near East* | 1 | 240 | [PDF](theNearEast/europa-counters-ne-rework-crop.pdf) (141 KB) | [All files](theNearEast/neContents.md) |
 | *Spain and Portugal* | 1 | 240 | [PDF](spainAndPortugal/europa-counters-sp-rework-crop.pdf) (112 KB) | [All files](spainAndPortugal/spContents.md) |
 | *Their Finest Hour* (1976) | 8 | 1,386 | [PDF](theirFinestHour/europa-counters-tfh-rework-crop.pdf) (633 KB) | [All files](theirFinestHour/tfhContents.md) |
-| **Total** | **36** | **7,866** | | |
+| *Western Desert* (1982), release candidate | 2 | 480 | With the final release | [All files](westernDesert/wdContents.md) |
+| **Total** | **38** | **8,346** | | |
+
+**New: *Western Desert*, release candidate 1 (23 December 2026).** Both sheets (33 and 34) are complete, but a last check against the original scans is still running, so some counters may change before the final release. The print-and-play PDF and the individual counters will come with it. Corrections are welcome.
 
 **Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 
