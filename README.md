@@ -28,8 +28,6 @@ This repo contains original content files related to the classic wargame series,
 | *Their Finest Hour* (1976) | 8 | 1,386 | [PDF](theirFinestHour/europa-counters-tfh-rework-crop.pdf) (633 KB) | [All files](theirFinestHour/tfhContents.md) |
 | **Total** | **36** | **7,866** | | |
 
-**New: *Their Finest Hour*, final release (23 December 2026).** The last check against the original scans is finished. One counter changed since release candidate 1: sheet 15-2, number 134, now has the unit id 2C (it was 20). Corrections are welcome.
-
 **Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 
 ## *Europa* counter rework
