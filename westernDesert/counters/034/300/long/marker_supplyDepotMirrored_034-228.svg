@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="300" data-marker="supplyDepotMirrored" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>supplyDepotMirrored: supply depot, black half on the left</title>
+ <desc>Europagrognard counter rework, license CC BY-NC-SA 4.0, does not cover original Europa assets</desc>
+ <path d="M150 48.75C205.8 48.75 251.25 94.2 251.25 150C251.25 205.8 205.8 251.25 150 251.25C93.525 251.25 48.75 206.475 48.75 150C48.75 91.725 91.725 48.75 150 48.75ZM238.875 150C238.875 98.475 201.525 61.125 150 61.125V238.875C201.525 238.875 238.875 201.525 238.875 150Z" style="fill:#000000;stroke:none"/>
+</svg>
