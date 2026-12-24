@@ -28,6 +28,6 @@ To save a file, open it and use GitHub's download button.
 - **SVG text:** easy to edit, but needs the [fonts](../assets/fonts/fontsREADME.md) installed to display properly
 - **SVG outline:** needs no fonts and works everywhere, but the text cannot be edited as text
 
-Individual counter SVG files (text and outline) will be added later at 300x300px and 75x75px (for Vassal).
+Individual counters: outlined SVG at 300x300px and 75x75px (for Vassal), with short names (sheet and number) or long names (with the unit); `-r` is a rear. See [counters](counters/), one folder per sheet.
 
 See also: [fair use](../fairUse.md), [licence](../LICENSE)
