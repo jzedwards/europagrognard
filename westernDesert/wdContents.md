@@ -1,9 +1,9 @@
 <!--
 title: Western Desert Contents
 filename: wdContents.md
-version: 1.2
+version: 1.3
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 author: J Edwards
 license: CC-BY-NC-SA-4.0
 -->
@@ -14,7 +14,7 @@ license: CC-BY-NC-SA-4.0
 
 2 sheets, 480 counters. [Back to the main page](../README.md)
 
-**Final release (23 December 2026).** Both sheets are complete, and the last check against the original scans is finished. Changed since the first upload of release candidate 1: on sheet 033 the airfields (99-112, 225-227, 233-235) and on sheet 034 the supply depots (225-240) now face the way they were printed, and the rears of 033 numbers 79 and 80 are 5-3-10. If you find an error, please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the sheet number and counter.
+**Final release (23 December 2026).** Both sheets are complete, and the last check against the original scans is finished. Changed since the first upload of release candidate 1: on sheet 033 the airfields (99-112, 225-227, 233-235) and on sheet 034 the supply depots (225-240) now face the way they were printed, and the rears of 033 numbers 79 and 80 are 5-3-10. Changed since the final release (24 December 2026): the New Zealand units on sheet 034 (1-5) have white symbols, as printed; the sheet, PDF and counter files are updated. If you find an error, please email [europagrognard@simpubs.org](mailto:europagrognard@simpubs.org) with the sheet number and counter.
 
 **Print and play:** [europa-counters-wd-rework-crop.pdf](europa-counters-wd-rework-crop.pdf) (216 KB) has every sheet, front then rear, with crop marks on the fronts. Print at 100%, not 'fit to page'.
 

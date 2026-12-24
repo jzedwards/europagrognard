@@ -27,46 +27,46 @@
 <svg id="c001" x="5" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L22910 front: 8-8 Inf XX 2NZ (NZ)</title>
 <rect x="0" y="0" width="45" height="45" fill="saddlebrown"/>
-<text id="c001-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">XX</text>
-<text id="c001-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
+<text id="c001-l-size" x="22.555" y="11.543" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">XX</text>
+<text id="c001-l-symbol" x="22.469" y="29.814" fill="white" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c001-l-factors" x="22.218" y="39.274" fill="white" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">8-8</text>
-<text id="c001-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2NZ</text>
+<text id="c001-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2NZ</text>
 </svg>
 <svg id="c002" x="13" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L22911 front: 8 Inf XX 2NZ (NZ)</title>
 <rect x="0" y="0" width="45" height="45" fill="saddlebrown"/>
-<rect id="c002-l-staff" x="13.469" y="30.942" width="0.900" height="7.198" fill="black"/>
-<text id="c002-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">XX</text>
-<text id="c002-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">А</text>
+<rect id="c002-l-staff" x="13.469" y="30.942" width="0.900" height="7.198" fill="white"/>
+<text id="c002-l-size" x="22.555" y="11.543" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">XX</text>
+<text id="c002-l-symbol" x="22.469" y="29.814" fill="white" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">А</text>
 <text id="c002-l-factors" x="22.218" y="39.274" fill="white" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">8</text>
-<text id="c002-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2NZ</text>
+<text id="c002-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">2NZ</text>
 </svg>
 <svg id="c003" x="21" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L22912 front: 3-8* Inf X 4NZ (NZ)</title>
 <rect x="0" y="0" width="45" height="45" fill="saddlebrown"/>
-<circle id="c003-l-supp" cx="10.125" cy="10.125" r="2.8125" fill="black"/>
-<text id="c003-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
-<text id="c003-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
+<circle id="c003-l-supp" cx="10.125" cy="10.125" r="2.8125" fill="white"/>
+<text id="c003-l-size" x="22.555" y="11.543" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
+<text id="c003-l-symbol" x="22.469" y="29.814" fill="white" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c003-l-factors" x="22.218" y="39.274" fill="white" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">3-8</text>
-<text id="c003-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">4NZ</text>
+<text id="c003-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">4NZ</text>
 </svg>
 <svg id="c004" x="29" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L22913 front: 2-8* Inf X 5NZ (NZ)</title>
 <rect x="0" y="0" width="45" height="45" fill="saddlebrown"/>
-<circle id="c004-l-supp" cx="10.125" cy="10.125" r="2.8125" fill="black"/>
-<text id="c004-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
-<text id="c004-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
+<circle id="c004-l-supp" cx="10.125" cy="10.125" r="2.8125" fill="white"/>
+<text id="c004-l-size" x="22.555" y="11.543" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
+<text id="c004-l-symbol" x="22.469" y="29.814" fill="white" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c004-l-factors" x="22.218" y="39.274" fill="white" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
-<text id="c004-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">5NZ</text>
+<text id="c004-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">5NZ</text>
 </svg>
 <svg id="c005" x="37" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L22914 front: 2-8* Inf X 6NZ (NZ)</title>
 <rect x="0" y="0" width="45" height="45" fill="saddlebrown"/>
-<circle id="c005-l-supp" cx="10.125" cy="10.125" r="2.8125" fill="black"/>
-<text id="c005-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
-<text id="c005-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
+<circle id="c005-l-supp" cx="10.125" cy="10.125" r="2.8125" fill="white"/>
+<text id="c005-l-size" x="22.555" y="11.543" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">X</text>
+<text id="c005-l-symbol" x="22.469" y="29.814" fill="white" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">d</text>
 <text id="c005-l-factors" x="22.218" y="39.274" fill="white" style="font-family:'TeX Gyre Heros';font-weight:bold;font-size:13.125px;text-anchor:middle">2-8</text>
-<text id="c005-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">6NZ</text>
+<text id="c005-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="white" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">6NZ</text>
 </svg>
 <svg id="c006" x="45" y="11" width="8" height="8" viewBox="0 0 45 45">
 <title>L22915 front: 7-8 Inf XX 6Aus (Aus)</title>
