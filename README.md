@@ -1,7 +1,7 @@
 <!--
 title: README
 filename: README.md
-version: 2.5
+version: 2.6
 created: 2026-12-17
 updated: 2026-12-24
 author: J Edwards
@@ -27,10 +27,8 @@ This repo contains original content files related to the classic wargame series,
 | *Spain and Portugal* | 1 | 240 | [PDF](spainAndPortugal/europa-counters-sp-rework-crop.pdf) (112 KB) | [All files](spainAndPortugal/spContents.md) |
 | *Their Finest Hour* (1976) | 8 | 1,386 | [PDF](theirFinestHour/europa-counters-tfh-rework-crop.pdf) (633 KB) | [All files](theirFinestHour/tfhContents.md) |
 | *Western Desert* (1982) | 2 | 480 | [PDF](westernDesert/europa-counters-wd-rework-crop.pdf) (216 KB) | [All files](westernDesert/wdContents.md) |
-| *Torch* (1985), release candidate | 2 | 480 | With the final release | [All files](torch/torContents.md) |
+| *Torch* (1985) | 2 | 480 | [PDF](torch/europa-counters-tor-rework-crop.pdf) (226 KB) | [All files](torch/torContents.md) |
 | **Total** | **40** | **8,826** | | |
-
-**New: *Torch*, release candidate 1 (24 December 2026).** Both sheets (44 and 45) are complete, but a last check against the original scans is still to finish, so some counters may change before the final release. The print-and-play PDF and the individual counters will come with it. Corrections are welcome.
 
 **Just want to print?** Download the PDF for your game and print it on US Letter at 100%, not 'fit to page'. It has every sheet, front then rear, with crop marks on the fronts.
 

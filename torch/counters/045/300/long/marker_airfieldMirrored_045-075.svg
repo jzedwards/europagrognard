@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="300" data-marker="airfieldMirrored" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+ <title>airfieldMirrored: airfield, mirrored as Western Desert prints it</title>
+ <desc>Europagrognard counter rework, license CC BY-NC-SA 4.0, does not cover original Europa assets</desc>
+ <path d="M90.175 209.917 71.575 227.517 84.575 238.517 113.575 209.917H188.575V239.917H204.575V209.917H238.575V193.917H204.575V113.717L236.175 81.917L225.975 71.717L204.175 92.717L203.975 63.917H187.575L187.975 105.317L103.175 193.917H62.575V209.917ZM188.575 127.517V193.917H126.175Z" style="fill:#000000;stroke:none"/>
+</svg>

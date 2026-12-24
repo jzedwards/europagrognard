@@ -1793,13 +1793,13 @@
 <text id="c201-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">135</text>
 </svg>
 <svg id="c202" x="75" y="119" width="8" height="8" viewBox="0 0 45 45">
-<title>L23186 front: 2-1-10 Arm II HG/HG (LW)</title>
+<title>L23186 front: 2-1-10 Arm II HG/I/HG (LW)</title>
 <rect x="0" y="0" width="45" height="45" fill="lightblue"/>
 <text id="c202-l-size" x="22.555" y="11.543" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:7.5px;text-anchor:middle">I I</text>
 <text id="c202-l-symbol" x="22.469" y="29.814" fill="black" style="font-family:Europa;font-weight:normal;font-size:22.5px;text-anchor:middle">a</text>
 <text id="c202-l-factors" x="22.218" y="39.274" fill="black" style="font-family:'TeX Gyre Heros Cn';font-weight:bold;font-size:13.125px;text-anchor:middle">2-1-10</text>
 <text id="c202-l-left" x="9.953" y="20.172" transform="rotate(-90 9.953 20.172)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">HG</text>
-<text id="c202-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">HG</text>
+<text id="c202-l-right" x="39.036" y="19.79" transform="rotate(-90 39.036 19.79)" fill="black" style="font-family:'TeX Gyre Heros';font-weight:normal;font-size:5.625px;text-anchor:middle">I/HG</text>
 </svg>
 <svg id="c203" x="83" y="119" width="8" height="8" viewBox="0 0 45 45">
 <title>L23187 front: 1-5 Glider Eng II 11 (LW)</title>
